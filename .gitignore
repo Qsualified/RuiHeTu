@@ -1,0 +1,8 @@
+/work/
+/frames/
+/previews/
+__pycache__/
+*.blend[0-9]*
+*.partial.mp4
+/AGENTS.md
+/prompt*.md
